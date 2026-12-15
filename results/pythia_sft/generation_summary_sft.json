@@ -1,0 +1,35 @@
+{
+  "variant": "sft",
+  "starts": 32,
+  "starts_sha256": "70e6211b6c0fe419f05e5438a1e37be2b0dfa81b04eacb65a890383c497c0101",
+  "base_model": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\models\\EleutherAI\\pythia-410m",
+  "adapter": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\minimal_410m_sft\\training\\adapter",
+  "adapter_model_sha256": "d2c12b2544e54d8077ea8535a0db8b060d639cab6f668f11e28a1c3def22ee23",
+  "prompt_source": "our_codes/es_only/policy.py:prompt",
+  "parser_source": "our_codes/es_only/core.py:parse_sequence (dim=32, states=32)",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "max_new_tokens": 128,
+    "stopping_criteria": "first closing bracket in decoded generated text",
+    "batch_size": 8,
+    "dtype": "float32"
+  },
+  "parse_ok": 32,
+  "parse_failures": 0,
+  "copied_input": 32,
+  "prompt_tokens": [
+    69
+  ],
+  "total_seconds": 5.34028170000056,
+  "chunk_seconds": [
+    1.4995859999999084,
+    1.283507500000269,
+    1.249319700000342,
+    1.2683176999998977
+  ],
+  "peak_vram_allocated_mib": 2089.39404296875,
+  "peak_vram_reserved_mib": 2156.0,
+  "new_oracle_calls": 0
+}

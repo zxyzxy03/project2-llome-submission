@@ -1,0 +1,19 @@
+﻿{
+  "root": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\our_codes\\project2_submission",
+  "readme_links_checked": 7,
+  "readme_links_missing": 0,
+  "json_configs_checked": [
+    "configs\\development_frozen_config.json",
+    "configs\\f2_final_config.json",
+    "configs\\inner_loop_es_f2.json",
+    "src\\inner_loop_es\\configs\\inner_loop_es_f2.json"
+  ],
+  "forbidden_extensions": [
+    ".bin",
+    ".pt",
+    ".pth",
+    ".safetensors"
+  ],
+  "errors": [],
+  "all_passed": true
+}

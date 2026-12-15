@@ -1,0 +1,36 @@
+{
+  "repo_id": "EleutherAI/pythia-410m",
+  "revision": "9879c9b5f8bea9051dcb0e68dff21493d67e9d4f",
+  "output_dir": "C:\\Users\\离弦\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\models\\EleutherAI\\pythia-410m",
+  "files": {
+    "config.json": {
+      "bytes": 570,
+      "sha256": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+    },
+    "model.safetensors": {
+      "bytes": 911373632,
+      "sha256": "3e09001631bb18ec8a6f4522f8e6ab26a53099e69228f9822adc91bfbe27511b"
+    },
+    "special_tokens_map.json": {
+      "bytes": 99,
+      "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+    },
+    "tokenizer.json": {
+      "bytes": 2113710,
+      "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+    },
+    "tokenizer_config.json": {
+      "bytes": 396,
+      "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+    }
+  },
+  "expected": {
+    "model.safetensors": {
+      "bytes": 911373632,
+      "sha256": "3e09001631bb18ec8a6f4522f8e6ab26a53099e69228f9822adc91bfbe27511b"
+    }
+  },
+  "all_passed": true,
+  "errors": [],
+  "download_note": "pytorch_model.bin intentionally not downloaded; model.safetensors is used."
+}

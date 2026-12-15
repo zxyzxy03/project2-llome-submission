@@ -1,0 +1,193 @@
+{
+  "final_confirmation": {
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "runs": 30,
+    "planned_real_calls": 150000,
+    "actual_new_calls": 150000,
+    "reused_results": 0,
+    "ledger_invocations": 1,
+    "ledger": [
+      {
+        "timestamp_utc": "2026-12-07T14:56:57Z",
+        "new_calls": 150000,
+        "runs": [
+          {
+            "seed": 100,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 100,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 100,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 101,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 101,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 101,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 102,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 102,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 102,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 103,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 103,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 103,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 104,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 104,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 104,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 105,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 105,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 105,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 106,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 106,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 106,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 107,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 107,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 107,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 108,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 108,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 108,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 109,
+            "group": "random_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 109,
+            "group": "fixed_gaussian_es_sideways",
+            "calls": 5000
+          },
+          {
+            "seed": 109,
+            "group": "adaptive_diagonal_es_sideways",
+            "calls": 5000
+          }
+        ],
+        "rerun_reasons": []
+      }
+    ]
+  },
+  "development": {
+    "authoritative_round_new_calls": 25600,
+    "earlier_equivalent_round_new_calls": 25600,
+    "cumulative_actual_new_calls": 51200,
+    "reused_results_not_executed": 50000
+  },
+  "cumulative": {
+    "actual_new_calls_executed": 201200,
+    "reused_results_not_executed": 50000,
+    "represented_total": 251200,
+    "reuse_rule": "reused results are never added to actual_new_calls_executed"
+  },
+  "seed_semantics": "Seeds 100-109 are search-RNG repetitions on the same f2 instance; they are not 10 different task instances."
+}

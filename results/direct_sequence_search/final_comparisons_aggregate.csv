@@ -1,0 +1,4 @@
+comparison,n,a_better,tie,b_better,mean_delta_best_b_minus_a,median_delta_best_b_minus_a,mean_delta_feasible_b_minus_a,mean_delta_duplicate_b_minus_a,note
+random_sideways_vs_fixed_gaussian_es_sideways,10,7,0,3,0.190234375,0.25,0.017699999999999973,0.00166,negative delta_best means B has a better (lower) objective
+random_sideways_vs_adaptive_diagonal_es_sideways,10,3,1,6,0.0109375,-0.1640625,0.047019999999999985,0.0046,negative delta_best means B has a better (lower) objective
+fixed_gaussian_es_sideways_vs_adaptive_diagonal_es_sideways,10,2,3,5,-0.179296875,-0.123046875,0.029320000000000013,0.00294,negative delta_best means B has a better (lower) objective

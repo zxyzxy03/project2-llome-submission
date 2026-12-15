@@ -1,0 +1,4 @@
+arm,steps,probe_parameter_update_delta,probe_initial_mean_reward,probe_final_mean_reward,best_so_far_search_reward,oracle_search_new,oracle_probe_new,oracle_cache_hits_search,oracle_cache_hits_probe,oracle_invalid_search,oracle_invalid_probe,generation_attempts,runtime_seconds,peak_vram_allocated_mib
+no_update,20,0.0,0.36865234375,0.36865234375,1.0,91,0,1184,16,5,0,1296,245.35704690000057,2276.11328125
+fixed_gaussian_es,20,0.0,0.36865234375,0.36865234375,1.0,90,0,1185,16,5,0,1296,243.83605510000052,2114.37451171875
+adaptive_diagonal_es,20,0.0,0.36865234375,0.36865234375,1.0,90,0,1185,16,5,0,1296,248.0505030000022,2114.96044921875

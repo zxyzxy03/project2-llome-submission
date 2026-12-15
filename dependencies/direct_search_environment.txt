@@ -1,0 +1,11 @@
+# Relevant packages in the existing f2 CPU environment
+# This is not a full environment lock; use the course environment when possible.
+torch==2.3.1
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.0
+pytorch-holo==0.0.1
+botorch==0.11.1
+gpytorch==1.11
+hydra-core==1.3.2
+omegaconf==2.3.0

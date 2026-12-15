@@ -1,0 +1,38 @@
+{
+  "check": "oracle scoring for the minimal Pythia-410M generation check",
+  "f2_root": "C:\\Users\\离弦\\Desktop\\project2",
+  "f2_config": {
+    "num_states": 32,
+    "dim": 32,
+    "num_motifs": 4,
+    "motif_length": 4,
+    "quantization": 4,
+    "noise_std": 0.0,
+    "negate": true,
+    "random_seed": 50494
+  },
+  "same_f2_instance_as_development": true,
+  "starts": 8,
+  "start_scores_reused_from_existing_history": 8,
+  "generation_candidate_attempts": 16,
+  "parse_success": 1,
+  "parse_failure": 15,
+  "oracle_requests_for_parsed_candidates": 1,
+  "oracle_cache_hits": 0,
+  "actual_new_oracle_calls": 1,
+  "unique_new_oracle_sequences": 1,
+  "feasible_candidates": 1,
+  "infeasible_candidates": 0,
+  "improved": 0,
+  "tie": 1,
+  "worse": 0,
+  "infeasible": 0,
+  "unscored_parse_failure": 15,
+  "per_start": {
+    "4": {
+      "tie": 1
+    }
+  },
+  "scored_output_file": "final_confirmation\\minimal_410m\\instruction\\candidates_scored.jsonl",
+  "accounting_note": "Start-sequence scores are reused from the existing f2 history. Only unique parsed candidates not already in cache are counted as new oracle calls. Parse failures are not sent to the oracle."
+}

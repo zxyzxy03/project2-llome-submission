@@ -1,0 +1,35 @@
+{
+  "variant": "base",
+  "starts": 32,
+  "starts_sha256": "70e6211b6c0fe419f05e5438a1e37be2b0dfa81b04eacb65a890383c497c0101",
+  "base_model": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\models\\EleutherAI\\pythia-410m",
+  "adapter": null,
+  "adapter_model_sha256": null,
+  "prompt_source": "our_codes/es_only/policy.py:prompt",
+  "parser_source": "our_codes/es_only/core.py:parse_sequence (dim=32, states=32)",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "max_new_tokens": 128,
+    "stopping_criteria": "first closing bracket in decoded generated text",
+    "batch_size": 8,
+    "dtype": "float32"
+  },
+  "parse_ok": 0,
+  "parse_failures": 32,
+  "copied_input": 0,
+  "prompt_tokens": [
+    69
+  ],
+  "total_seconds": 9.489753500000006,
+  "chunk_seconds": [
+    2.5288201000003028,
+    2.2918666999994457,
+    2.2924431999999797,
+    2.3665569000004325
+  ],
+  "peak_vram_allocated_mib": 2246.22607421875,
+  "peak_vram_reserved_mib": 2332.0,
+  "new_oracle_calls": 0
+}

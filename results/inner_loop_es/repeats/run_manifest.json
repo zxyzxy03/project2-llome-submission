@@ -1,0 +1,64 @@
+{
+  "config": "inner_loop_es/configs/inner_loop_es_f2.json",
+  "starts_sha256": "4251ea83ab0ab4fc06b2471ef3fc2333b65d924d9bedb43255c34bd4a18ad62c",
+  "seeds": [
+    20261214,
+    20261215,
+    20261216
+  ],
+  "arms": [
+    "no_update",
+    "fixed_gaussian_es",
+    "adaptive_diagonal_es"
+  ],
+  "planned_runs": 9,
+  "planned_candidate_attempts": 11664,
+  "runs": {
+    "20261214/no_update": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261214\\no_update"
+    },
+    "20261214/fixed_gaussian_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261214\\fixed_gaussian_es"
+    },
+    "20261214/adaptive_diagonal_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261214\\adaptive_diagonal_es"
+    },
+    "20261215/no_update": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261215\\no_update"
+    },
+    "20261215/fixed_gaussian_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261215\\fixed_gaussian_es"
+    },
+    "20261215/adaptive_diagonal_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261215\\adaptive_diagonal_es"
+    },
+    "20261216/no_update": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261216\\no_update"
+    },
+    "20261216/fixed_gaussian_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261216\\fixed_gaussian_es"
+    },
+    "20261216/adaptive_diagonal_es": {
+      "status": "completed_validated",
+      "reason": "validated complete run",
+      "output": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\inner_loop_es\\repeats\\seed_20261216\\adaptive_diagonal_es"
+    }
+  },
+  "note": "Each arm starts from the same base+adapter parameters and the same cached-score snapshot."
+}

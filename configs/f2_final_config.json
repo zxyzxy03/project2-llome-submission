@@ -1,0 +1,159 @@
+{
+  "experiment": "Ehrlich f2 final confirmation: random vs fixed Gaussian ES vs adaptive diagonal ES",
+  "frozen": true,
+  "scope": "Held-out final confirmation on search seeds 100-109 with the fixed f2 instance random_seed=50494. No tuning on final results.",
+  "benchmark": "LLOME Ehrlich f2",
+  "f2_config": {
+    "num_states": 32,
+    "dim": 32,
+    "num_motifs": 4,
+    "motif_length": 4,
+    "quantization": 4,
+    "noise_std": 0.0,
+    "negate": true,
+    "random_seed": 50494
+  },
+  "instance_seed": 50494,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "groups": [
+    "random_sideways",
+    "fixed_gaussian_es_sideways",
+    "adaptive_diagonal_es_sideways"
+  ],
+  "methods": {
+    "random_sideways": {
+      "method": "random",
+      "acceptance": "sideways",
+      "rng": "random.Random(seed + 1000)"
+    },
+    "fixed_gaussian_es_sideways": {
+      "method": "fixed_gaussian_es",
+      "acceptance": "sideways",
+      "theta_init": 0.0,
+      "sigma": 1.0,
+      "pairs": 4,
+      "mean_lr": 0.05,
+      "rng": "random.Random(seed)"
+    },
+    "adaptive_diagonal_es_sideways": {
+      "method": "adaptive_diagonal_es",
+      "acceptance": "sideways",
+      "theta_init": 0.0,
+      "sigma_init": 1.0,
+      "log_sigma_init": 0.0,
+      "pairs": 4,
+      "mean_lr": 0.05,
+      "log_sigma_lr": 0.01,
+      "sigma_bounds": [
+        0.5,
+        2.0
+      ],
+      "rng": "random.Random(seed)",
+      "mean_gradient": "(r_plus-r_minus)*z/(2*sigma)",
+      "log_sigma_gradient": "((r_plus+r_minus)/2-b)*(z*z-1)",
+      "baseline_b": "known true reward of the batch parent",
+      "update_order": "both gradients at pre-update parameters; one batch update",
+      "clip": "sigma=exp(log_sigma); project sigma to [0.5,2.0]; log_sigma=log(clipped_sigma)"
+    }
+  },
+  "shared": {
+    "budget_per_main_run": 5000,
+    "pilot_budget": 200,
+    "batch_size": 8,
+    "pairs": 4,
+    "acceptance": "sideways",
+    "accept_rng": "random.Random(seed + 20000)",
+    "includes_initialization": true,
+    "duplicates_counted": true,
+    "infeasible_scored_and_counted": true,
+    "infeasible_reward": -1.0,
+    "initialization": "same initial_solution for every method and seed"
+  },
+  "budget_per_run": 5000,
+  "runs": 30,
+  "planned_real_calls": 150000,
+  "seed_semantics": "Seeds 100-109 are search-RNG repetitions on the same f2 instance; they are not 10 different task instances.",
+  "shared_initialization": "Every method and seed receives the same initial_solution because Ehrlich.initial_solution resets its generator to random_seed=50494.",
+  "regret_definition": "regret = best_objective + 1.0; optimum objective = -1.0",
+  "code_sha256": {
+    "f2_plateau_search.py": "64aca84e36835cf9941fe0ff63e7ab2a2883cf152194e4fae0572e5c45efd839",
+    "f2_adaptive_es.py": "0f2cfc76a8c0804da9b239b7047ed36fcfda045dcceba2f743f434a14c5d5cef",
+    "f2_adaptive_es_search.py": "df494dc688a5e576d65ecc743de4302edc9b4715f036bc3b78a5287944f198f1",
+    "f2_final_confirm.py": "b22f9b0557693578dbec8b2ef6742ab7373567c6a07b915a2d9fcfcb2ddcd612"
+  },
+  "gradient_check": {
+    "primary": {
+      "file": "f2_adaptive_es_gradient_checks_lowdim.json",
+      "role": "primary_dimension_and_formula_check",
+      "dim": 16,
+      "pairs_per_seed": 200000,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "thresholds": {
+        "cosine_min": 0.99,
+        "relative_l2_max": 0.05,
+        "sign_match_min": 0.95
+      },
+      "all_passed": true,
+      "formula_audit_all_ok": true,
+      "estimator": "f2_adaptive_es.estimate_adaptive_gradients",
+      "estimator_source_sha256": "0f2cfc76a8c0804da9b239b7047ed36fcfda045dcceba2f743f434a14c5d5cef",
+      "status": "passed"
+    },
+    "high_dimensional_diagnostic": {
+      "file": "f2_adaptive_es_gradient_checks.json",
+      "role": "high_dimensional_variance_diagnostic",
+      "dim": 1024,
+      "pairs_per_seed": 200000,
+      "thresholds": {
+        "cosine_min": 0.985,
+        "relative_l2_max": 0.2,
+        "sign_match_min": 0.96,
+        "note": "loose, for the high-dimensional diagnostic only"
+      },
+      "all_passed": true,
+      "note": "retained; looser diagnostic thresholds only"
+    }
+  },
+  "gradient_check_file_sha256": "3f8870d5530a085dce524dd5ea4d64e5d11e6bdefbd39b4ec149516a44ff083b",
+  "development_reference": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "summary_file": "f2_adaptive_es_summary.csv",
+    "report": "f2_adaptive_es_report.md"
+  },
+  "versions": {
+    "python": "3.11.7 (tags/v3.11.7:fa7a6f2, Dec  4 2023, 19:24:49) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.22621-SP0",
+    "torch": "2.3.1+cpu",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.0"
+  },
+  "notes": [
+    "The development results on seeds 42-46 are shown separately.",
+    "Reused development baseline calls are never added to executed calls.",
+    "Final seeds were frozen before this confirmation run."
+  ],
+  "frozen_config_sha256": "43cf28e9506958f226fc9df1d708d5c8b7bb3f271ffada27b8fbc0eea7db3040"
+}

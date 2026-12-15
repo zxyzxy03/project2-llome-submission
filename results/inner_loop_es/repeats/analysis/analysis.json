@@ -1,0 +1,102 @@
+{
+  "scope": "three search seeds on the same f2 instance; not three task instances",
+  "seeds": [
+    20261214,
+    20261215,
+    20261216
+  ],
+  "arms": [
+    "no_update",
+    "fixed_gaussian_es",
+    "adaptive_diagonal_es"
+  ],
+  "candidate_attempts": 11664,
+  "new_calls": 799,
+  "cache_hits": 10783,
+  "parse_failures": 82,
+  "aggregate": [
+    {
+      "arm": "no_update",
+      "seeds": 3,
+      "mean_avg_best_gain": 0.0,
+      "min_avg_best_gain": 0.0,
+      "max_avg_best_gain": 0.0,
+      "mean_probe_reward_delta": 0.0,
+      "changed_probe_outputs": 0,
+      "mean_search_copy_rate": 0.8856770833333333,
+      "mean_parse_rate": 0.9927083333333333,
+      "mean_feasible_rate": 0.9635416666666666,
+      "total_new_calls": 271,
+      "total_cache_hits": 3589,
+      "total_parse_failures": 28,
+      "total_runtime_seconds": 833.3133682999905,
+      "max_peak_vram_mib": 2276.11328125,
+      "mean_best_gain_by_start": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    {
+      "arm": "fixed_gaussian_es",
+      "seeds": 3,
+      "mean_avg_best_gain": 0.0,
+      "min_avg_best_gain": 0.0,
+      "max_avg_best_gain": 0.0,
+      "mean_probe_reward_delta": 0.0,
+      "changed_probe_outputs": 0,
+      "mean_search_copy_rate": 0.890625,
+      "mean_parse_rate": 0.99296875,
+      "mean_feasible_rate": 0.9643229166666667,
+      "total_new_calls": 264,
+      "total_cache_hits": 3597,
+      "total_parse_failures": 27,
+      "total_runtime_seconds": 796.7558028999993,
+      "max_peak_vram_mib": 2276.40625,
+      "mean_best_gain_by_start": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    {
+      "arm": "adaptive_diagonal_es",
+      "seeds": 3,
+      "mean_avg_best_gain": 0.0,
+      "min_avg_best_gain": 0.0,
+      "max_avg_best_gain": 0.0,
+      "mean_probe_reward_delta": 0.0,
+      "changed_probe_outputs": 0,
+      "mean_search_copy_rate": 0.890625,
+      "mean_parse_rate": 0.99296875,
+      "mean_feasible_rate": 0.9643229166666667,
+      "total_new_calls": 264,
+      "total_cache_hits": 3597,
+      "total_parse_failures": 27,
+      "total_runtime_seconds": 821.1850344999984,
+      "max_peak_vram_mib": 2276.9921875,
+      "mean_best_gain_by_start": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  ],
+  "start_0_note": "Start 0 is already optimal (fitness 1.0); copying it is not search success.",
+  "pairwise_note": "Pairwise differences are relative to the same seed's no_update arm."
+}

@@ -1,0 +1,9 @@
+test_quadratic_mean_and_log_sigma_gradients (inner_loop_es.test_estimators.EstimatorChecks.test_quadratic_mean_and_log_sigma_gradients) ... ok
+test_replayed_event_is_not_billed_twice (inner_loop_es.test_estimators.OracleReplayCheck.test_replayed_event_is_not_billed_twice) ... ok
+test_prompt_matches_shared_edit_pair_serialization (inner_loop_es.test_shared_adapter.SharedAdapterChecks.test_prompt_matches_shared_edit_pair_serialization) ... ok
+test_source_record_is_deterministic (inner_loop_es.test_shared_adapter.SharedAdapterChecks.test_source_record_is_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.887s
+
+OK

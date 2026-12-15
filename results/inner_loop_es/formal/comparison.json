@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "no_update",
+    "fixed_gaussian_es",
+    "adaptive_diagonal_es"
+  ],
+  "root": "C:\\Users\\离弦\\Desktop\\project2\\final_confirmation\\inner_loop_es\\formal",
+  "initial_probe_sequences_identical": true,
+  "initial_probe_rewards_identical": true,
+  "no_update_center_unchanged": true,
+  "rows": [
+    {
+      "arm": "no_update",
+      "steps": 20,
+      "probe_parameter_update_delta": 0.0,
+      "probe_initial_mean_reward": 0.36865234375,
+      "probe_final_mean_reward": 0.36865234375,
+      "best_so_far_search_reward": 1.0,
+      "oracle_search_new": 91,
+      "oracle_probe_new": 0,
+      "oracle_cache_hits_search": 1184,
+      "oracle_cache_hits_probe": 16,
+      "oracle_invalid_search": 5,
+      "oracle_invalid_probe": 0,
+      "generation_attempts": 1296,
+      "runtime_seconds": 245.35704690000057,
+      "peak_vram_allocated_mib": 2276.11328125
+    },
+    {
+      "arm": "fixed_gaussian_es",
+      "steps": 20,
+      "probe_parameter_update_delta": 0.0,
+      "probe_initial_mean_reward": 0.36865234375,
+      "probe_final_mean_reward": 0.36865234375,
+      "best_so_far_search_reward": 1.0,
+      "oracle_search_new": 90,
+      "oracle_probe_new": 0,
+      "oracle_cache_hits_search": 1185,
+      "oracle_cache_hits_probe": 16,
+      "oracle_invalid_search": 5,
+      "oracle_invalid_probe": 0,
+      "generation_attempts": 1296,
+      "runtime_seconds": 243.83605510000052,
+      "peak_vram_allocated_mib": 2114.37451171875
+    },
+    {
+      "arm": "adaptive_diagonal_es",
+      "steps": 20,
+      "probe_parameter_update_delta": 0.0,
+      "probe_initial_mean_reward": 0.36865234375,
+      "probe_final_mean_reward": 0.36865234375,
+      "best_so_far_search_reward": 1.0,
+      "oracle_search_new": 90,
+      "oracle_probe_new": 0,
+      "oracle_cache_hits_search": 1185,
+      "oracle_cache_hits_probe": 16,
+      "oracle_invalid_search": 5,
+      "oracle_invalid_probe": 0,
+      "generation_attempts": 1296,
+      "runtime_seconds": 248.0505030000022,
+      "peak_vram_allocated_mib": 2114.96044921875
+    }
+  ],
+  "notes": [
+    "probe_parameter_update_delta = mean final probe reward - mean initial probe reward.",
+    "best_minus_mean is not included here as a total: it is descriptive only.",
+    "All rows come from this run; no external ES result is imported."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "small LoRA SFT diagnostic, not the full LLOME pipeline",
+  "eval_history": "C:\\Users\\离弦\\Desktop\\project2\\f2_final_seed100_random_sideways_history.csv",
+  "eval_history_sha256": "5c6f8d9ccae921a5a43a9e2aa92e7888a4e90ea43302dd43f08ec71f4aca7ab1",
+  "train_history": [
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_plateau_history.csv",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_adaptive_es_history.csv",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_local_search_history.csv",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_final_history.csv"
+  ],
+  "train_history_sha256": {
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_plateau_history.csv": "3940f05542959aef20c7fb84a2584ebee1d2ef73525375ebc94a3f1ae1534134",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_adaptive_es_history.csv": "3c6ce2b3ac2cb84133751edd91359dad2d433081794a2cbd27e4d381018b8dea",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_local_search_history.csv": "01e76edbb18697443bccda9883e27aadcaef83c44774c247f64610f78d25a98f",
+    "C:\\Users\\离弦\\Desktop\\project2\\f2_final_history.csv": "a8edbaecbd7271e7383bbba2a4aec5fa3183e4ae9463755ed0216301bf1711e7"
+  },
+  "start_count": 32,
+  "max_pair_count": 500,
+  "available_unique_pairs": 491,
+  "selected_pair_count": 491,
+  "selection_seed": 20261213,
+  "max_distance": 8,
+  "strict_improvement": "target_objective < source_objective; both feasible",
+  "reserved_eval_start_count": 32,
+  "reserved_eval_starts_in_selected_pairs": 0,
+  "pair_diagnostics": {
+    "history_rows_read": 376000,
+    "history_rows_by_file": {
+      "C:\\Users\\离弦\\Desktop\\project2\\f2_plateau_history.csv": 100000,
+      "C:\\Users\\离弦\\Desktop\\project2\\f2_adaptive_es_history.csv": 75000,
+      "C:\\Users\\离弦\\Desktop\\project2\\f2_local_search_history.csv": 51000,
+      "C:\\Users\\离弦\\Desktop\\project2\\f2_final_history.csv": 150000
+    },
+    "rows_with_two_finite_objectives": 242065,
+    "candidates_excluded_by_reserved_eval_start": 62,
+    "candidates_excluded_not_strictly_improving": 241337,
+    "candidates_excluded_distance": 0,
+    "available_unique_pairs": 491
+  },
+  "input_prompt_prefix": "<inc> ",
+  "target_serialization": "json.dumps(list(target_sequence))",
+  "new_oracle_calls": 0,
+  "note": "Only already-scored f2 rows were used to construct training pairs. The 32 final evaluation starts were reserved before pair construction; any row with a reserved start as source or target was excluded. No new oracle calls were made for training data. The evaluation is a diagnostic, not an independent final confirmation."
+}

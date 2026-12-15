@@ -1,0 +1,162 @@
+{
+  "invocations": [
+    {
+      "timestamp_utc": "2026-12-07T14:56:57Z",
+      "new_calls": 150000,
+      "runs": [
+        {
+          "seed": 100,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 100,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 100,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 101,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 101,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 101,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 102,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 102,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 102,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 103,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 103,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 103,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 104,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 104,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 104,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 105,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 105,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 105,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 106,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 106,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 106,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 107,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 107,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 107,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 108,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 108,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 108,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 109,
+          "group": "random_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 109,
+          "group": "fixed_gaussian_es_sideways",
+          "calls": 5000
+        },
+        {
+          "seed": 109,
+          "group": "adaptive_diagonal_es_sideways",
+          "calls": 5000
+        }
+      ],
+      "rerun_reasons": []
+    }
+  ],
+  "total_new_calls": 150000
+}

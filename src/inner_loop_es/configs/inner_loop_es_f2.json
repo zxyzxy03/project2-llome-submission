@@ -1,0 +1,53 @@
+{
+  "benchmark": {
+    "dim": 32,
+    "num_states": 32,
+    "num_motifs": 4,
+    "motif_length": 4,
+    "quantization": 4,
+    "noise_std": 0.0,
+    "negate": true,
+    "random_seed": 50494
+  },
+  "base_model": "project2_6617_extracted/Project2-6617-changes-acceleration/models/EleutherAI/pythia-410m",
+  "adapter": "final_confirmation/minimal_410m_sft/training/adapter",
+  "training_pairs": "final_confirmation/minimal_410m_sft/train_pairs.jsonl",
+  "starts": "final_confirmation/inner_loop_es/starts.json",
+  "cache_histories": [
+    "f2_plateau_history.csv",
+    "f2_adaptive_es_history.csv",
+    "f2_local_search_history.csv",
+    "f2_final_history.csv"
+  ],
+  "shared_finetune_utils": "project2_6617_extracted/Project2-6617-changes-acceleration/llome-replication/finetune_utils.py",
+  "oracle": {
+    "python": ".venv/Scripts/python.exe",
+    "f2_root": ".",
+    "penalty": -0.1
+  },
+  "generation": {
+    "dim": 32,
+    "states": 32,
+    "max_new_tokens": 128,
+    "batch_size": 8
+  },
+  "es": {
+    "seed": 20261213,
+    "search_prompts": 8,
+    "directions": 4,
+    "formal_steps": 20,
+    "pilot_steps": 2,
+    "sigma0": 0.01,
+    "sigma_min": 0.005,
+    "sigma_max": 0.02,
+    "mean_learning_rate": 0.0001,
+    "log_sigma_learning_rate": 0.001,
+    "last_blocks": 0
+  },
+  "arms": [
+    "no_update",
+    "fixed_gaussian_es",
+    "adaptive_diagonal_es"
+  ],
+  "output_root": "final_confirmation/inner_loop_es"
+}

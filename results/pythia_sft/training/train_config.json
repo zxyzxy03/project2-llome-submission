@@ -1,0 +1,73 @@
+{
+  "scope": "small LoRA SFT diagnostic; one fixed configuration, no hyperparameter search",
+  "base_model": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\models\\EleutherAI\\pythia-410m",
+  "base_model_manifest": {
+    "repo_id": "EleutherAI/pythia-410m",
+    "revision": "9879c9b5f8bea9051dcb0e68dff21493d67e9d4f",
+    "output_dir": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\project2_6617_extracted\\Project2-6617-changes-acceleration\\models\\EleutherAI\\pythia-410m",
+    "files": {
+      "config.json": {
+        "bytes": 570,
+        "sha256": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+      },
+      "model.safetensors": {
+        "bytes": 911373632,
+        "sha256": "3e09001631bb18ec8a6f4522f8e6ab26a53099e69228f9822adc91bfbe27511b"
+      },
+      "special_tokens_map.json": {
+        "bytes": 99,
+        "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+      },
+      "tokenizer.json": {
+        "bytes": 2113710,
+        "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+      },
+      "tokenizer_config.json": {
+        "bytes": 396,
+        "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+      }
+    },
+    "expected": {
+      "model.safetensors": {
+        "bytes": 911373632,
+        "sha256": "3e09001631bb18ec8a6f4522f8e6ab26a53099e69228f9822adc91bfbe27511b"
+      }
+    },
+    "all_passed": true,
+    "errors": [],
+    "download_note": "pytorch_model.bin intentionally not downloaded; model.safetensors is used."
+  },
+  "data_dir": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\minimal_410m_sft",
+  "data_manifest": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\minimal_410m_sft\\data_manifest.json",
+  "data_manifest_sha256": "03e2c7574d930d9bb287f46cecb9839f02df8b03b751b26e0ab816858ac0ae98",
+  "eval_starts": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\minimal_410m_sft\\eval_starts.json",
+  "eval_starts_sha256": "70e6211b6c0fe419f05e5438a1e37be2b0dfa81b04eacb65a890383c497c0101",
+  "train_pairs": "C:\\Users\\\u79bb\u5f26\\Desktop\\project2\\final_confirmation\\minimal_410m_sft\\train_pairs.jsonl",
+  "train_pairs_sha256": "e9dd792e84b807747139eb024180e45843539d1c10c4d0192319cf0dde908447",
+  "pair_count": 491,
+  "epochs": 1.0,
+  "learning_rate": 0.0001,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "lora_target_modules": [
+    "query_key_value"
+  ],
+  "max_grad_norm": 1.0,
+  "seed": 20261213,
+  "max_len": 135,
+  "actual_max_len": 135,
+  "actual_min_len": 135,
+  "actual_median_len": 135,
+  "actual_p95_len": 135,
+  "truncation": false,
+  "trainable_parameters": 786432,
+  "total_parameters": 406120448,
+  "trainable_fraction": 0.001936450143973051,
+  "optimizer": "torch.optim.AdamW",
+  "loss": "causal LM loss only on target tokens; prompt/padding labels are -100",
+  "prompt_source": "our_codes/es_only/policy.py:prompt",
+  "label_source": "our_codes/es_only/policy.py:train_sft (target-only mask, EOS appended)"
+}

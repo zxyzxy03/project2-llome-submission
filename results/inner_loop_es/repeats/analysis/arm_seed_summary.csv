@@ -1,0 +1,4 @@
+arm,seeds,mean_avg_best_gain,min_avg_best_gain,max_avg_best_gain,mean_probe_reward_delta,changed_probe_outputs,mean_search_copy_rate,mean_parse_rate,mean_feasible_rate,total_new_calls,total_cache_hits,total_parse_failures,total_runtime_seconds,max_peak_vram_mib,mean_best_gain_by_start
+no_update,3,0.0,0.0,0.0,0.0,0,0.8856770833333333,0.9927083333333333,0.9635416666666666,271,3589,28,833.3133682999905,2276.11328125,"{'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0}"
+fixed_gaussian_es,3,0.0,0.0,0.0,0.0,0,0.890625,0.99296875,0.9643229166666667,264,3597,27,796.7558028999993,2276.40625,"{'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0}"
+adaptive_diagonal_es,3,0.0,0.0,0.0,0.0,0,0.890625,0.99296875,0.9643229166666667,264,3597,27,821.1850344999984,2276.9921875,"{'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0}"
